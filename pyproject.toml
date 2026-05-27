@@ -1,0 +1,65 @@
+[project]
+name = "tokopt"
+version = "0.1.0"
+description = "Post-hoc BPE tokenizer adaptation: script-aware pruning, continued BPE extension, lightweight calibration"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Nic Wienandt", email = "nic@foxvalleyai.org" }]
+license = { text = "Apache-2.0" }
+
+dependencies = [
+    "transformers>=4.46",
+    "tokenizers>=0.20",
+    "datasets>=3.0",
+    "accelerate>=1.0",
+    "peft>=0.13",
+    "torch>=2.4",
+    "numpy>=1.26",
+    "tqdm>=4.66",
+    "matplotlib>=3.9",
+    "pyyaml>=6.0",
+    "regex>=2024.5",
+    "sentencepiece>=0.2",
+    "protobuf>=5.0",
+    "rich>=13.7",
+    "click>=8.1",
+]
+
+[project.optional-dependencies]
+quant = [
+    "auto-gptq>=0.7",
+    "autoawq>=0.2",
+    "bitsandbytes>=0.44",
+]
+bench = [
+    "llama-cpp-python>=0.3",
+    "lm-eval>=0.4",
+]
+dev = [
+    "pytest>=8.0",
+    "pytest-xdist>=3.6",
+    "ruff>=0.6",
+    "ipython>=8.0",
+]
+
+[project.scripts]
+tokopt = "tokopt.cli:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "W", "UP", "B", "SIM"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra -q"

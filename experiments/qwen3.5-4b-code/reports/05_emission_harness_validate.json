@@ -1,0 +1,32 @@
+{
+  "tally": {
+    "opportunities": 601,
+    "hits": {
+      "1": 393,
+      "2": 471,
+      "5": 548
+    },
+    "misses": {
+      "1": 6,
+      "2": 2,
+      "5": 2
+    },
+    "divergences": {
+      "1": 202,
+      "2": 128,
+      "5": 51
+    },
+    "rate": {
+      "1": 0.9849624060150376,
+      "2": 0.9957716701902748,
+      "5": 0.9963636363636363
+    }
+  },
+  "extra": {
+    "synthetic_new_tokens": 13,
+    "candidate_texts": "' return', ' print', ' def', ' self', ' None', ' import', ' for', ' if', ' in', ' range', '    ', '()', '():'",
+    "expected_rate@1": ">= 0.85 (these are tokens the model already knows; high rate validates harness mechanics)",
+    "n_heldout_docs": 50,
+    "total_heldout_tokens": 25735
+  }
+}

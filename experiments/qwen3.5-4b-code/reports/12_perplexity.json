@@ -1,0 +1,36 @@
+{
+  "results": [
+    {
+      "label": "baseline",
+      "model_path": "Qwen/Qwen3.5-4B",
+      "ppl_self": 3.7235126554848277,
+      "bits_per_char": 0.5199146505307554,
+      "total_target_tokens": 292721,
+      "total_chars": 1067855
+    },
+    {
+      "label": "pruned",
+      "model_path": "/data/tokopt/experiments/qwen3.5-4b-code/checkpoints/pruned",
+      "ppl_self": 3.753584536231596,
+      "bits_per_char": 0.5230957411097861,
+      "total_target_tokens": 292721,
+      "total_chars": 1067855
+    },
+    {
+      "label": "ext_zero",
+      "model_path": "/data/tokopt/experiments/qwen3.5-4b-code/checkpoints/ext10k-mergetree",
+      "ppl_self": 7.939221557569353,
+      "bits_per_char": 0.7906972052331438,
+      "total_target_tokens": 282486,
+      "total_chars": 1067855
+    },
+    {
+      "label": "ext_cal75",
+      "model_path": "ext10k-mergetree + cal100/step00075/embed",
+      "ppl_self": 3.685231423954039,
+      "bits_per_char": 0.4941846525577121,
+      "total_target_tokens": 280439,
+      "total_chars": 1067855
+    }
+  ]
+}

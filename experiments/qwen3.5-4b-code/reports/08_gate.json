@@ -1,0 +1,36 @@
+{
+  "tally": {
+    "opportunities": 11262,
+    "hits": {
+      "1": 0,
+      "2": 4307,
+      "5": 8251
+    },
+    "misses": {
+      "1": 7964,
+      "2": 4374,
+      "5": 1302
+    },
+    "divergences": {
+      "1": 3298,
+      "2": 2581,
+      "5": 1709
+    },
+    "rate": {
+      "1": 0.0,
+      "2": 0.49614099758092384,
+      "5": 0.8637077357898042
+    }
+  },
+  "extra": {
+    "n_new_tokens_in_vocab": 7839,
+    "n_new_with_decomp": 7839,
+    "held_out_docs": 500,
+    "total_held_out_tokens": 280553,
+    "new_token_share_of_stream": "4.02%",
+    "free_gen_ref_per_1k": "40.2",
+    "held_out_NSL": "0.961",
+    "verdict": "PROCEED \u2014 Pattern B: r1=0.000 but r5=0.864. New tokens are contextually plausible but the tied LM head has no learned preference. This is the calibration target the paper anticipates (\u00a73.7)."
+  },
+  "verdict_ok": true
+}

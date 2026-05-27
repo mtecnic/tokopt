@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.venv-quant/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# experiment outputs
+experiments/*/checkpoints/
+experiments/*/logs/
+experiments/*/tokenizers/*/
+
+# corpus data (too large for git)
+data/
+
+# model downloads
+models/
+
+# misc
+*.log
+.DS_Store
